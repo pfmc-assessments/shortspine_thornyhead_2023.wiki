@@ -57,7 +57,7 @@ See the additional parameter line in the `Q_parms` matrix
 * Q is fixed, i.e., by no floating (`float` = 0) and not estimating (`PHASE` = -1)
 
 
-### Control file
+### forecast file
 
 1- Forecast selectivity 
 Set as the mean from year range
