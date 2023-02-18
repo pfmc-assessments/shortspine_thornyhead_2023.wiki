@@ -10,6 +10,31 @@
 
 ## Landings Information
 
+### Fleets 
+* North (OR and WA) trawl 
+* North (OR and WA) non-trawl
+* South (CA) trawl
+* South (CA) non-trawl
+
+### PacFIN Data 
+1981-2013, all states 
+* All landings for shortspine and nominal shortspine categories
+* Unidentified thorny heads were multiplied by coastwide ratio for `shortspine / (shortspine + longspine)` 
+            
+### Historical Landings Data 
+Catches prior to 1981 were set equal to those used in the previous model, rather than to the reconstructed history provided by CDFW and ODFW for most West Coast assessments. 
+* The California catch reconstruction did not split unspecified thornyheads into the two species. Recordings of longspine thornyhead prior to 1981 (e.g. 0.2 mt in 1977) are so low that the ratio of specified catch is not likely to be representative of the true ratio. The impact on the shortspine assessment of assuming all pre- PacFIN catch was shortspine is smaller than the impact of this assumption on the longspine assessment, but using the catch reconstruction for one species and the values from the previous assessment for another would risk double counting catch. 
+* Therefore, the catch from the previous assessments, both of which had a thorough independent review, were used for both species in the current assessments for the years prior to 1981. 
+* A sensitivity analysis indicated that the differences in these alternative assumptions about historical catch had very little impact on the model results.
+
+## Fishery Length Compositions
+Fishery size-composition data were obtained from randomly collected samples from PacFIN for 1978-2012 and expanded.
+
+*Note: The length samples from the **Trawl North fleet in the years 1994 and 1995** showed a very different pattern than the surrounding years (and different from each-other). The sample sizes for these years was lower than most other years, so the observed differences are more likely due to non-representative than changes in the fishery or population. Therefore these two years were not included in the base model. This change made very little difference in model results.*
+
+The **input sample sizes** were set to `Ninput = Nsampled^0.6`, which is an approximation to the pattern found by Stewart and Hamel (2013; their figure 4D). The input sample sizes were further tuned in the manner suggested by [Stewart and Hamel (2013)](https://doi.org/10.1139/cjfas-2013-0289). 
+* This involved adjusting the input sample size so that the arithmetic mean of the input length composition sample sizes for each fleet was similar to the harmonic mean of the estimated effective sample sizes for that fleet (Table 7). The tuning was not updated after changes to the model were made in the review panel, but the resulting differences in adjusted input and effective samples sizes were viewed by the reviewers as small enough to remain present in the final base model.
+
 ## Discards Information
 
 ## Biological Information
