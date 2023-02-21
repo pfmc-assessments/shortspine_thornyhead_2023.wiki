@@ -5,8 +5,10 @@
 | NWFSCCombo       | 2003-2013       | 1         | Depth: 183m, 550, 1280m  | Latitude: 34.5, 40.5 | Shallow strata only used in strata north of 40.5N lat      |
 | NWFSCSlope       | 1998-2002       | 1         | Depth: 500m              | Latitude: 40.5, 43   |       |
 | AFSCSlope        | 1997, 1999-2001 | 1         | Depth: 500m              |                      |       |
-| Triennial 1      | 1980-2004       | 3         | None                     |                      |       |
-| Triennial 2      | 1995-2004       | 3         | None                     |                      |       |
+| Triennial 1      | 1980-2004       | 3         | None                     |                      | Depths <350m only      |
+| Triennial 2      | 1995-2004       | 3         | None                     |                      | Depths >350m only      |
+
+Survey indices were derived both from design-based methods and using delta-GLMM methods. Both methodologies yielded very similar indices nd trends. GLMM results were used in the actual model. _Note that GLMM methods are no longer trusted to generate valid indices of abundance from survey data, and have been replaced by geostatistical methods._
 
 ## Landings Information
 
