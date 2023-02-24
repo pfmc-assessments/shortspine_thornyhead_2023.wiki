@@ -3,7 +3,8 @@ List all SS models (and their associated information) in the table below:
 | Model Name        | Date Run  | Branch/Fork      | Status       | Assigned | Major Changes/Notes                                       |   
 | :---              | :----     | :---             | :---         | :--      | :--                                                       |      
 | 2013 v3.24        | 02/12/23  | B: 2013_ss_model | Merged (02/14/23)     | JZ       | Reproduces 2013 assessment results using 2013 SS version. |
-| 2013 v3.30 bridge | 02/24/23  | B: 2013_bridge   | Merged (02/24/23)  | JZ, MV   | Reproduces 2013 results using modern SS version. |   | 2023 base model   | *         | B: 2023_base_ss  | In Progress        | *        | Same model structure as 2013, but with updated data through 2023. |
+| 2013 v3.30 bridge | 02/24/23  | B: 2013_bridge   | Merged (02/24/23)  | JZ, MV   | Reproduces 2013 results using modern SS version. |
+| 2023 base model   |  | B: 2023_ss_base | In progress |  | 2013 model structure but using updated data through 2023 |
 
 
 ## Major implementations in the SS input files to transition the 2013 model from SS v3.24 to SS v3.30 
