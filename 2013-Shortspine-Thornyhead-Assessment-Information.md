@@ -46,6 +46,7 @@ The **input sample sizes** were set to `Ninput = Nsampled^0.6`, which is an appr
 ### Maturity
 
 ### Fecundity
+The 2013 assessment assumed that spawning biomass was equivalent to spawning output. 
 
 ### Natural Mortality
 The 2013 assessment set a prior on natural mortality based on a maximum age estimated at 100 years by Butler et al. (1995). The natural mortality prior had a mean of 0.0505 and a standard deviation on a log scale of 0.5361. This is cited in 2013 assessment as Hamel, pers. comm.. The 2013 base model fixed M at the mean of this prior distribution. It was noted that M may decrease with age as shortspine thornyhead migrate ontogenetically down the slope and into the oxygen minimum zone, which is largely devoid of predators for fish of their body size. An earlier 2005 assessment fixed M at 0.05.
