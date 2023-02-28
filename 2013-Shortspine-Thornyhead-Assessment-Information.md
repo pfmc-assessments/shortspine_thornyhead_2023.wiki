@@ -42,6 +42,8 @@ The **input sample sizes** were set to `Ninput = Nsampled^0.6`, which is an appr
 ## Biological Information
 
 ### Length-Weight Relationship
+The 2013 assessment used a length logistic regression curve for maturity from Pearson and Gunderson (2003), which estimated length at 50% maturity to be 18.2 cm on the West coast. This was modeled as,
+M(L) = (1+ e<sup>-2.3(L - 18.2)</sup>)<sup>-1 </sup>
 
 ### Maturity
 
