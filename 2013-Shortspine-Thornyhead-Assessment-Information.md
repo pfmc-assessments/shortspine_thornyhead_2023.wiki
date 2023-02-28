@@ -46,15 +46,15 @@ The **input sample sizes** were set to `Ninput = Nsampled^0.6`, which is an appr
 ### Maturity
 The 2013 assessment used a length logistic regression curve for maturity from Pearson and Gunderson (2003), which estimated length at 50% maturity to be 18.2 cm on the West coast. This was modeled as,
 
-***
-_M_(_L_) = (1+ e<sup>-2.3(L - 18.2)</sup>)<sup>-1 </sup>
+
+__M__(__L__) = (1+ e<sup>-2.3(L - 18.2)</sup>)<sup>-1 </sup>
 
 Updated maturity observations from the 2011 and 2012 NSWFSC trawl survey suggested spatial complexity in maturation that could not be resolved with the number of samples available. The 2013 assessment conducted a sensitivity to the empirical estimates of maturity in 2 cm length bins and also to an intermediate pattern developed by multiplying the logistic maturity ogive used in the 2005 assessment (Pearson and Gunderson 2003) by a maximum fraction of mature or spawning fish, which was assumed to increase linearly from 50% at 20 cm to 100% at 70 cm,
-***
-     _f_(_L_) = 0.3 + 0.01_L_
+
+     __f__(__L__) = 0.3 + 0.01__L__
 
 The maturity ogive used in this alternative was the product of the linear and logistic functions,
-***
+
      _M_(_L_) = (0.3 + 0.01_L_)((1+ e<sup>-2.3(L - 18.2)</sup>)<sup>-1 </sup>)
 
 Sizes beyond 70 cm were assumed to be 100% mature.
