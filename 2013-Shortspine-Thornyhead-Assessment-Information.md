@@ -51,11 +51,11 @@ M(L) = (1+ e<sup>-2.3(L - 18.2)</sup>)<sup>-1 </sup>
 
 Updated maturity observations from the 2011 and 2012 NSWFSC trawl survey suggested spatial complexity in maturation that could not be resolved with the number of samples available. The 2013 assessment conducted a sensitivity to the empirical estimates of maturity in 2 cm length bins and also to an intermediate pattern developed by multiplying the logistic maturity ogive used in the 2005 assessment (Pearson and Gunderson 2003) by a maximum fraction of mature or spawning fish, which was assumed to increase linearly from 50% at 20 cm to 100% at 70 cm,
 
-     f(L) = 0.3 + 0.01 L
+f(L) = 0.3 + 0.01 L
 
 The maturity ogive used in this alternative was the product of the linear and logistic functions,
 
-     M(L) = (0.3 + 0.01 L)((1+ e<sup>-2.3(L - 18.2)</sup>)<sup>-1 </sup>)
+M(L) = (0.3 + 0.01 L) * (M(L) = (1+ e<sup>-2.3(L - 18.2)</sup>)<sup>-1 </sup>)
 
 Sizes beyond 70 cm were assumed to be 100% mature.
 
