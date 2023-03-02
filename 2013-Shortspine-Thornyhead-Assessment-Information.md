@@ -38,6 +38,10 @@ The **input sample sizes** were set to `Ninput = Nsampled^0.6`, which is an appr
 * This involved adjusting the input sample size so that the arithmetic mean of the input length composition sample sizes for each fleet was similar to the harmonic mean of the estimated effective sample sizes for that fleet (Table 7). The tuning was not updated after changes to the model were made in the review panel, but the resulting differences in adjusted input and effective samples sizes were viewed by the reviewers as small enough to remain present in the final base model.
 
 ## Discards Information
+Discard rates were estimated from three periods. The first estimates for the years 1985–1987 were calculated from Oregon State University observer study (Pikitch et al., 1988), which included data from only the Trawl North fleet. The second set covered the years 1995–1999 using the Enhanced Data Collection Project (EDCP), which again only included data from the Trawl North fleet. The third, and most precise set of estimates covered the years 2002–2011 using the ongoing West Coast Groundfish Observer Program (WCGOP), which included samples from all four fleets used in the base model.
+
+Discard rates and associated uncertainty were newly calculated from the early discard study (J. Wallace, pers. comm.) and the WCGOP data (J. Jannot, pers. comm.). The EDCP discard rates and uncertainty intervals were retained from the previous assessment as the raw data were not obtained in time to do a reanalysis of these rates. For the other three fleets, discard rates were only available for the years 2002–2011 from the WCGOP database. 
+
 
 ## Biological Information
 
