@@ -38,7 +38,7 @@ The **input sample sizes** were set to `Ninput = Nsampled^0.6`, which is an appr
 * This involved adjusting the input sample size so that the arithmetic mean of the input length composition sample sizes for each fleet was similar to the harmonic mean of the estimated effective sample sizes for that fleet (Table 7). The tuning was not updated after changes to the model were made in the review panel, but the resulting differences in adjusted input and effective samples sizes were viewed by the reviewers as small enough to remain present in the final base model.
 
 ## Discards Information
-Discard rates were estimated from three periods. The first estimates for the years 1985–1987 were calculated from Oregon State University observer study (Pikitch et al., 1988), which included data from only the Trawl North fleet. The second set covered the years 1995–1999 using the Enhanced Data Collection Project (EDCP), which again only included data from the Trawl North fleet. The third, and most precise set of estimates covered the years 2002–2011 using the ongoing West Coast Groundfish Observer Program (WCGOP), which included samples from all four fleets used in the base model.
+In the 2013 Assessment, discard rates were estimated from three periods. The first estimates for the years 1985–1987 were calculated from Oregon State University observer study (Pikitch et al., 1988), which included data from only the Trawl North fleet. The second set covered the years 1995–1999 using the Enhanced Data Collection Project (EDCP), which again only included data from the Trawl North fleet. The third and most precise set of estimates covered the years 2002–2011 using the ongoing West Coast Groundfish Observer Program (WCGOP), which included samples from all four fleets used in the base model.
 
 Discard rates and associated uncertainty were newly calculated from the early discard study (J. Wallace, pers. comm.) and the WCGOP data (J. Jannot, pers. comm.). The EDCP discard rates and uncertainty intervals were retained from the previous assessment as the raw data were not obtained in time to do a reanalysis of these rates. For the other three fleets, discard rates were only available for the years 2002–2011 from the WCGOP database. 
 
@@ -46,6 +46,14 @@ Discard rates and associated uncertainty were newly calculated from the early di
 ## Biological Information
 
 ### Length-Weight Relationship
+The 2013 assessment calculated the length-weight relationship from 10,787 fish collected in the NWFSC trawl survey over the years 1999-2012.  A single relationship was used for both sexes, and unsexed fish were excluded from the analysis. The unsexed fish were primarily small fish which have little influence on the conversion of numbers to biomass in the model, but including them in the estimation resulted in a reduction of fit to the larger fish. This may have been caused by less relative precision in the scale for weights below 0.05 kg. The estimated mean weight at length is 
+	
+W(L) = 4.771E-6 · L3.263, 
+
+where L is the length in cm and W is the weight in kg. This is very similar to the values from Jacobson (1990) used in the previous assessment,
+	
+W(L) = 4.9E-6 · L 3.264.
+
 
 ### Maturity
 The 2013 assessment used a length logistic regression curve for maturity from Pearson and Gunderson (2003), which estimated length at 50% maturity to be 18.2 cm on the West coast. This was modeled as,
